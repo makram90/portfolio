@@ -1,12 +1,11 @@
 ---
-title: sharfiwork2prefferd
-emoji: 🐳
+title: sharfiwork
+emoji: 🔥 
 colorFrom: yellow
 colorTo: gray
 sdk: static
 pinned: false
 tags:
-  - deepsite
+  - makram
 ---
 
-Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
