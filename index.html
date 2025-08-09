@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammed Shafi | Cybersecurity Professional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 50%, #3b82f6 100%);
+        }
+        
+        .portfolio-item:hover .portfolio-overlay {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .portfolio-overlay {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.3s ease;
+            background: rgba(30, 58, 138, 0.9);
+        }
+        
+        .certification-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        .certification-card {
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link {
+            position: relative;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -2px;
+            left: 0;
+            background-color: #3b82f6;
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-3">
+            <div class="flex items-center justify-between">
+                <div class="text-2xl font-bold text-blue-900">MSHAFI</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link text-gray-700 hover:text-blue-600">Home</a>
+                    <a href="#about" class="nav-link text-gray-700 hover:text-blue-600">About</a>
+                    <a href="#services" class="nav-link text-gray-700 hover:text-blue-600">Services</a>
+                    <a href="#portfolio" class="nav-link text-gray-700 hover:text-blue-600">Portfolio</a>
+                    <a href="#certifications" class="nav-link text-gray-700 hover:text-blue-600">Certifications</a>
+                    <a href="#contact" class="nav-link text-gray-700 hover:text-blue-600">Contact</a>
+                </div>
+                <button class="md:hidden focus:outline-none" id="menu-toggle">
+                    <svg class="w-6 h-6 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            <div class="md:hidden hidden py-2" id="mobile-menu">
+                <a href="#home" class="block px-3 py-2 text-gray-700 hover:bg-blue-50 rounded">Home</a>
+                <a href="#about" class="block px-3 py-2 text-gray-700 hover:bg-blue-50 rounded">About</a>
+                <a href="#services" class="block px-3 py-2 text-gray-700 hover:bg-blue-50 rounded">Services</a>
+                <a href="#portfolio" class="block px-3 py-2 text-gray-700 hover:bg-blue-50 rounded">Portfolio</a>
+                <a href="#certifications" class="block px-3 py-2 text-gray-700 hover:bg-blue-50 rounded">Certifications</a>
+                <a href="#contact" class="block px-3 py-2 text-gray-700 hover:bg-blue-50 rounded">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient text-white py-20 md:py-32">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Mohammed Shafi</h1>
+                <h2 class="text-2xl md:text-3xl font-semibold mb-6">Cybersecurity Engineer & Ethical Hacker</h2>
+                <p class="text-lg mb-8">Protecting digital assets through comprehensive security assessments, penetration testing, and SOC analysis.</p>
+                <div class="flex space-x-4">
+                    <a href="#contact" class="bg-white text-blue-900 px-6 py-3 rounded-lg font-medium hover:bg-gray-100 transition duration-300">Get In Touch</a>
+                    <a href="#portfolio" class="border-2 border-white px-6 py-3 rounded-lg font-medium hover:bg-white hover:text-blue-900 transition duration-300">View My Work</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <div class="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-white shadow-xl">
+                    <img src="https://eu-images.contentstack.com/v3/assets/blt69509c9116440be8/blt8ffb90a2f64bacfa/6776f4544b281ca5e2bc465a/cybersecurity_NicoElNino-AlamyStockPhoto.jpg?width=1280&auto=webp&quality=80&format=jpg&disable=upscale" alt="Mohammed Shafi" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-blue-900 mb-16">About Me</h2>
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/3 mb-10 md:mb-0 flex justify-center">
+                    <div class="relative w-64 h-64 md:w-80 md:h-80 rounded-lg overflow-hidden shadow-xl">
+                        <img src="https://images.unsplash.com/photo-1580927752452-89d86da3fa0a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Mohammed Shafi working" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="md:w-2/3 md:pl-12">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-4">Who I Am</h3>
+                    <p class="text-gray-600 mb-6">I'm a passionate Cybersecurity Engineer with over 10 years of experience in protecting organizations from digital threats. My expertise spans across penetration testing, ethical hacking, and SOC analysis, helping businesses fortify their defenses against evolving cyber threats.</p>
+                    
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-4">My Approach</h3>
+                    <p class="text-gray-600 mb-6">I believe in a proactive security approach - identifying vulnerabilities before they can be exploited. My methodology combines technical expertise with an understanding of business objectives to deliver security solutions that are both robust and practical.</p>
+                    
+                    <div class="grid grid-cols-2 gap-4 mb-6">
+                        <div class="flex items-center">
+                            <div class="bg-blue-100 p-2 rounded-full mr-3">
+                                <i class="fas fa-shield-alt text-blue-600"></i>
+                            </div>
+                            <span class="text-gray-700">Penetration Testing</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-blue-100 p-2 rounded-full mr-3">
+                                <i class="fas fa-user-secret text-blue-600"></i>
+                            </div>
+                            <span class="text-gray-700">Ethical Hacking</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-blue-100 p-2 rounded-full mr-3">
+                                <i class="fas fa-desktop text-blue-600"></i>
+                            </div>
+                            <span class="text-gray-700">SOC Analysis</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-blue-100 p-2 rounded-full mr-3">
+                                <i class="fas fa-network-wired text-blue-600"></i>
+                            </div>
+                            <span class="text-gray-700">Network Security</span>
+                        </div>
+                    </div>
+                    
+                    <a href="#contact" class="inline-block bg-blue-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-blue-700 transition duration-300">Contact Me</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-blue-900 mb-16">My Services</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition duration-300">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-bug text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Penetration Testing</h3>
+                    <p class="text-gray-600">Comprehensive security assessments to identify vulnerabilities in your systems before attackers can exploit them.</p>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition duration-300">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-user-shield text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Ethical Hacking</h3>
+                    <p class="text-gray-600">Simulating cyber attacks to test your organization's defenses and improve security posture.</p>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition duration-300">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-eye text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">SOC Analysis</h3>
+                    <p class="text-gray-600">24/7 monitoring of security events, incident response, and threat intelligence to protect your assets.</p>
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition duration-300">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-lock text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Vulnerability Assessment</h3>
+                    <p class="text-gray-600">Systematic review of security weaknesses in your systems and recommendations for mitigation.</p>
+                </div>
+                
+                <!-- Service 5 -->
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition duration-300">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-code text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Secure Code Review</h3>
+                    <p class="text-gray-600">Manual and automated analysis of application source code to identify security vulnerabilities.</p>
+                </div>
+                
+                <!-- Service 6 -->
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition duration-300">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-graduation-cap text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Security Training</h3>
+                    <p class="text-gray-600">Customized security awareness training for employees to reduce human-related security risks.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-blue-900 mb-16">My Portfolio</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Portfolio Item 1 -->
+                <div class="portfolio-item relative rounded-xl overflow-hidden shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Financial Institution Security Assessment" class="w-full h-64 object-cover">
+                    <div class="portfolio-overlay absolute inset-0 flex flex-col justify-end p-6 text-white">
+                        <h3 class="text-xl font-bold mb-2">Financial Institution Security Assessment</h3>
+                        <p class="text-sm">Conducted comprehensive penetration testing for a major bank, identifying critical vulnerabilities in their online banking platform.</p>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 2 -->
+                <div class="portfolio-item relative rounded-xl overflow-hidden shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="E-commerce Platform Security" class="w-full h-64 object-cover">
+                    <div class="portfolio-overlay absolute inset-0 flex flex-col justify-end p-6 text-white">
+                        <h3 class="text-xl font-bold mb-2">E-commerce Platform Security</h3>
+                        <p class="text-sm">Performed ethical hacking on a high-traffic e-commerce site, preventing potential data breaches affecting 2M+ users.</p>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 3 -->
+                <div class="portfolio-item relative rounded-xl overflow-hidden shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Healthcare Data Protection" class="w-full h-64 object-cover">
+                    <div class="portfolio-overlay absolute inset-0 flex flex-col justify-end p-6 text-white">
+                        <h3 class="text-xl font-bold mb-2">Healthcare Data Protection</h3>
+                        <p class="text-sm">Implemented security controls for a hospital network, ensuring HIPAA compliance and protecting sensitive patient data.</p>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 4 -->
+                <div class="portfolio-item relative rounded-xl overflow-hidden shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=765&q=80" alt="IoT Security Framework" class="w-full h-64 object-cover">
+                    <div class="portfolio-overlay absolute inset-0 flex flex-col justify-end p-6 text-white">
+                        <h3 class="text-xl font-bold mb-2">IoT Security Framework</h3>
+                        <p class="text-sm">Developed security protocols for a smart home device manufacturer, preventing potential remote exploitation vulnerabilities.</p>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 5 -->
+                <div class="portfolio-item relative rounded-xl overflow-hidden shadow-lg">
+                    <img src="https://www.csoonline.com/wp-content/uploads/2025/05/2505185-0-23123100-1747376615-iStock-1724735466_b8d7de.jpg?quality=50&strip=all" alt="Cloud Security Architecture" class="w-full h-64 object-cover">
+                    <div class="portfolio-overlay absolute inset-0 flex flex-col justify-end p-6 text-white">
+                        <h3 class="text-xl font-bold mb-2">Cloud Security Architecture</h3>
+                        <p class="text-sm">Designed and implemented AWS security architecture for a SaaS provider, achieving SOC 2 Type II compliance.</p>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 6 -->
+                <div class="portfolio-item relative rounded-xl overflow-hidden shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Red Team Engagement" class="w-full h-64 object-cover">
+                    <div class="portfolio-overlay absolute inset-0 flex flex-col justify-end p-6 text-white">
+                        <h3 class="text-xl font-bold mb-2">Red Team Engagement</h3>
+                        <p class="text-sm">Led a simulated attack on a Fortune 500 company, exposing critical gaps in their physical and digital security.</p>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 7 -->
+                <div class="portfolio-item relative rounded-xl overflow-hidden shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Mobile App Security Audit" class="w-full h-64 object-cover">
+                    <div class="portfolio-overlay absolute inset-0 flex flex-col justify-end p-6 text-white">
+                        <h3 class="text-xl font-bold mb-2">Mobile App Security Audit</h3>
+                        <p class="text-sm">Conducted security assessment for a popular fintech app, identifying and helping fix OWASP Top 10 vulnerabilities.</p>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 8 -->
+                <div class="portfolio-item relative rounded-xl overflow-hidden shadow-lg">
+                    <img src="https://digitalhealth.org.au/wp-content/uploads/2022/03/technology-security-concept-safety-digital-protection-system-1080x675.jpg" alt="Security Operations Center Setup" class="w-full h-64 object-cover">
+                    <div class="portfolio-overlay absolute inset-0 flex flex-col justify-end p-6 text-white">
+                        <h3 class="text-xl font-bold mb-2">Security Operations Center Setup</h3>
+                        <p class="text-sm">Established a 24/7 SOC for a regional bank, reducing incident response time from hours to minutes.</p>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 9 -->
+                <div class="portfolio-item relative rounded-xl overflow-hidden shadow-lg">
+                    <img src="https://chargebacks911.com/wp-content/uploads/2025/01/PCI-DSS-Compliance2-blog.jpg" alt="PCI DSS Compliance" class="w-full h-64 object-cover">
+                    <div class="portfolio-overlay absolute inset-0 flex flex-col justify-end p-6 text-white">
+                        <h3 class="text-xl font-bold mb-2">PCI DSS Compliance</h3>
+                        <p class="text-sm">Guided a payment processor through PCI DSS certification, implementing necessary controls and documentation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-blue-900 mb-16">My Certifications</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Certification 1 -->
+                <div class="certification-card bg-white p-6 rounded-xl shadow-md">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-blue-100 p-3 rounded-lg mr-4">
+                            <i class="fas fa-certificate text-blue-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold">Certified Ethical Hacker (CEH)</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">EC-Council's flagship certification demonstrating skills in ethical hacking techniques and methodologies.</p>
+                    <div class="text-sm text-blue-600 font-medium">Issued: 2021</div>
+                </div>
+                
+                <!-- Certification 2 -->
+                <div class="certification-card bg-white p-6 rounded-xl shadow-md">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-blue-100 p-3 rounded-lg mr-4">
+                            <i class="fas fa-certificate text-blue-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold">Cisco Certified Network Associate (CCNA)</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Validates ability to install, configure, operate, and troubleshoot medium-size routed and switched networks.</p>
+                    <div class="text-sm text-blue-600 font-medium">Issued: 2020</div>
+                </div>
+                
+                <!-- Certification 3 -->
+                <div class="certification-card bg-white p-6 rounded-xl shadow-md">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-blue-100 p-3 rounded-lg mr-4">
+                            <i class="fas fa-certificate text-blue-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold">CompTIA Security+</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Validates baseline cybersecurity skills and knowledge in risk management, cryptography, and network security.</p>
+                    <div class="text-sm text-blue-600 font-medium">Issued: 2019</div>
+                </div>
+                
+                <!-- Certification 6 -->
+                <div class="certification-card bg-white p-6 rounded-xl shadow-md">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-blue-100 p-3 rounded-lg mr-4">
+                            <i class="fas fa-certificate text-blue-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold">Cisco Certified Network Professional (CCNP)</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Validates advanced knowledge and skills in enterprise networking solutions, including routing, switching, security, and troubleshooting.</p>
+                    <div class="text-sm text-blue-600 font-medium">Issued: 2021</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-blue-900 text-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16">Get In Touch</h2>
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h3 class="text-2xl font-semibold mb-6">Contact Information</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="bg-blue-800 p-3 rounded-full mr-4">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium">Email</h4>
+                                <a href="mailto:Kk.akram0123@gmail.com" class="text-blue-200 hover:text-white">Kk.akram0123@gmail.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-blue-800 p-3 rounded-full mr-4">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium">Phone</h4>
+                                <a href="tel:+1510 453 4074" class="text-blue-200 hover:text-white">+1 (510) 453-4074</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-blue-800 p-3 rounded-full mr-4">
+                                <i class="fab fa-linkedin-in"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium">LinkedIn</h4>
+                                <a href="https://www.linkedin.com/in/mohammed-shafi-5475a3b2" target="_blank" class="text-blue-200 hover:text-white">https://www.linkedin.com/in/mohammed-shafi-5475a3b2</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-blue-800 p-3 rounded-full mr-4">
+                                <i class="fab fa-github"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium">GitHub</h4>
+                                <a href="https://github.com/makram90" target="_blank" class="text-blue-200 hover:text-white">github.com/mshafi</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-blue-800 p-3 rounded-full mr-4">
+                                <i class="fas fa-file-pdf"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium">Resume</h4>
+                                <a href="https://docs.google.com/document/d/1GL80oxyDsaEKqH9Esgrscn9LrF08VH9M/edit?tab=t.0" class="text-blue-200 hover:text-white">Download PDF</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2 md:pl-12">
+                    <h3 class="text-2xl font-semibold mb-6">Location</h3>
+                    <div class="bg-white rounded-xl overflow-hidden shadow-lg h-64">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.9663095343008!2d-74.00425872426418!3d40.74076987932881!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259bf5c1654f3%3A0xc80f9cfce5383d5d!2sMadison%20Square%20Garden!5e0!3m2!1sen!2sus!4v1689693221834!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <p class="mt-4 text-blue-200">Based in New York, serving clients worldwide.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-950 text-white py-8">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="text-xl font-bold mb-4 md:mb-0">MSHAFI</div>
+            </div>
+            <div class="border-t border-blue-800 mt-8 pt-8 text-center text-blue-300">
+                <p>&copy; 2025 Mohammed Shafi. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    const mobileMenu = document.getElementById('mobile-menu');
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
